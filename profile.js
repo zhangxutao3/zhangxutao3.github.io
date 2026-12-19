@@ -5,10 +5,7 @@ const sources = {
   pku: 'https://cese.pku.edu.cn/tzgg/12hjkxygcxy167813.htm',
   team: 'https://www.camscma.cn/article/5444.html',
   contest: 'https://graduate.camscma.cn/article/18/970.html',
-  forum: 'https://mm.cms1924.org/cn/web/program/32449?date_id=15304&hall_id=35325&session_id=1018428',
-  salon: 'https://graduate.camscma.cn/article/36/1310.html',
-  phd: 'https://graduate.camscma.cn/article/18/1375.html',
-  cuit: 'https://www.cuit.edu.cn/info/1007/16080.htm'
+  phd: 'https://graduate.camscma.cn/article/18/1375.html'
 };
 
 const honors = [
@@ -21,14 +18,7 @@ const honors = [
   [2024, '中国气象服务协会首届青年创意作品征集与交流活动二等奖', 'Second Prize, inaugural Youth Innovation Competition, China Meteorological Service Association', 'contest']
 ];
 
-const talks = [
-  ['2026.08.13', '基于人工智能驱动的中国近地面能见度与颗粒物时空无缝感知', 'AI-based mapping of surface visibility and particulate matter across China', '第 18 届气象前沿科技青年报告汇 · 分会场口头报告', '18th Young Scientists Forum on Frontiers in Meteorology · Oral presentation', 'forum'],
-  ['2026.05.23', '全球气溶胶业务预报人工智能大模型', 'An AI model for operational global aerosol forecasting', '全球人工智能技术大会（GAITC 2026）· 杭州', 'Global Artificial Intelligence Technology Conference (GAITC 2026) · Hangzhou', 'qingyuan'],
-  ['2025.10.25', '科研经验分享：选题、实践、写作润色与投稿', 'From a research question to a manuscript submission', '中国气象科学研究院第九期研学沙龙', '9th Graduate Research Salon, Chinese Academy of Meteorological Sciences', 'salon']
-];
-
 const education = [
   ['2025', '至今', 'Present', '博士研究生', 'PhD student', '中国气象科学研究院、中国科学院大学（联合培养）', 'Chinese Academy of Meteorological Sciences and University of Chinese Academy of Sciences (joint program)', 'phd'],
-  ['2022', '2025', '2025', '硕士研究生', 'Master’s student', '中国气象科学研究院', 'Chinese Academy of Meteorological Sciences', 'group'],
-  ['2018', '2022', '2022', '本科生', 'Undergraduate', '成都信息工程大学大气科学学院', 'School of Atmospheric Sciences, Chengdu University of Information Technology', 'cuit']
+  ['2022', '2025', '2025', '硕士研究生', 'Master’s student', '中国气象科学研究院', 'Chinese Academy of Meteorological Sciences', 'group']
 ];

@@ -24,10 +24,6 @@ function renderProfile(){
     '<a class="edu" ' + external(sources[id]) + '><time>' + from + ' – ' + t(end,endEN) +
     '</time><span>' + t(role,roleEN) + '</span><strong>' + escapeText(t(cn,en)) + '</strong>' +
     icon('out') + '</a>').join('');
-  one('#events').innerHTML = talks.map(([date,cn,en,place,placeEN,id]) =>
-    '<a class="item" ' + external(sources[id]) + '><time datetime="' + date.replaceAll('.','-') + '">' +
-    date + '</time><div><h3>' + escapeText(t(cn,en)) + '</h3><p class="detail">' +
-    escapeText(t(place,placeEN)) + '</p></div>' + icon('out') + '</a>').join('');
 }
 
 function chooseLanguage(){

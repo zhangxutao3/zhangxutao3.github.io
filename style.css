@@ -98,9 +98,6 @@ h2 small{font-size:17px;font-weight:400;letter-spacing:0;color:var(--muted)}
 .item time,.edu time{font-size:15.5px;color:#4f6a85;font-variant-numeric:tabular-nums}
 .item:hover h3,.item:hover .icon,.edu:hover strong,.edu:hover .icon{color:var(--blue)}
 .edu{grid-template-columns:158px 137px minmax(0,1fr) 18px}
-#events .item{grid-template-columns:158px minmax(0,1fr) 18px;padding-block:19px}
-#events .item h3{font-weight:600}
-.detail{font-size:14.5px;color:var(--muted);margin-top:3px}
 footer{margin-top:var(--space);background:#f4f8fc}
 .bottom{padding-block:26px;font-size:14px;color:#536b85}
 .return{gap:7px;white-space:nowrap}
@@ -141,7 +138,6 @@ html:lang(en) .profile>div{grid-template-columns:128px 1fr}
   .profile-links{column-gap:17px}
   dt{font-size:15px}
   .edu{grid-template-columns:125px 115px 1fr 18px}
-  #events .item{grid-template-columns:125px 1fr 18px}
 }
 @media(max-width:830px){
   :root{--space:47px;--header:66px;--page:89%}
@@ -207,9 +203,7 @@ html:lang(en) .profile>div{grid-template-columns:128px 1fr}
   .edu{grid-template-columns:110px 1fr 15px}
   .edu strong{grid-column:1/3;grid-row:2}
   .edu .icon{grid-column:3;grid-row:1/3}
-  #events .item{grid-template-columns:1fr 15px;gap:5px 10px;padding-block:17px}
-  #events time{grid-column:1/-1}
-  .item time,.edu time,.detail{font-size:14px}
+  .item time,.edu time{font-size:14px}
   .bottom{font-size:12px;gap:9px;flex-wrap:wrap;padding-block:20px}
   .filters{margin-top:16px;gap:8px}
   .filters select{padding:8px 4px;font-size:13px}
