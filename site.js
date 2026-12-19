@@ -142,8 +142,8 @@ function renderPapers(){
   one('.filters').hidden=featured;
   one('#results').hidden=featured;
   one('#results').textContent=shown.length?
-    t('显示 '+shown.length+' 篇，共收录 '+publications.length+' 篇','Showing '+shown.length+' of '+publications.length+' listed articles'):
-    t('没有匹配的论文，请更换关键词或重置筛选条件。','No articles found. Try another keyword or reset the filters.');
+    t('共 '+shown.length+' 篇',shown.length+' '+(shown.length===1?'article':'articles')):
+    t('未找到相关论文','No matching articles');
   one('#list').replaceChildren(...shown.map(makePaper));
 }
 function resetFilters(){
